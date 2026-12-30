@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#104b47"><meta name="referrer" content="no-referrer">
+<meta name="description" content="Votre bilan Personnalisé ANKIRA. En complément du bilan Découverte, préparez un plan d’action adapté à votre foyer pour les 30 prochains jours.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png"><link rel="icon" href="./icon-192.png">
+<link rel="stylesheet" href="./style.css"><title>Bilan Personnalisé • ANKIRA</title>
+</head>
+<body>
+<header><div class="wrap top"><button class="brand" id="home" aria-label="Accueil du bilan"><img src="logo.jpg" width="142" height="57" alt="ANKIRA"></button>
+<div class="toptools"><span class="mode" id="mode" hidden></span><button id="install" class="quiet" hidden>Installer</button><button id="help" class="quiet"></button></div></div></header>
+<div role="status" id="net" hidden>Vous êtes hors connexion. Vous pouvez continuer à répondre.</div>
+<main class="wrap" tabindex="-1" id="app"><p>Ouverture du bilan…</p><noscript>Pour utiliser ce questionnaire, activez JavaScript.</noscript></main>
+<footer class="wrap"><span>ANKIRA · Bilan Personnalisé</span><button data-do="privacy">Vos données</button><button data-do="installInfo">Installer l’application</button><button data-do="reset" id="reset" hidden>Effacer mon brouillon</button></footer>
+<dialog id="modal" aria-labelledby="modalTitle"><div class="dialogInner" id="modalInner"></div></dialog>
+<div role="status" id="toast" hidden></div>
+<script src="./config.js"></script><script src="./questionnaire.js"></script><script src="./app.js"></script>
+</body></html>

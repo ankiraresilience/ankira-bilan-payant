@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://*.supabase.co; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>ANKIRA • Gestion des bilans Personnalisés</title>
+<link rel="icon" href="../icon-192.png"><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="admin.css"></head>
+<body>
+<header><div class="wrap top"><div class="brand"><img src="../logo.jpg" alt="ANKIRA"></div><span class="mode">Administration</span><button id="logout" hidden>Quitter</button></div></header>
+<main class="wrap">
+<h1>Bilans Personnalisés</h1>
+<p id="message" role="status" aria-live="polite"></p>
+<div class="card" id="login"><h2>Ouvrir les dossiers</h2>
+<p>Utilisez le jeton d’administration ANKIRA sur un appareil de confiance. La session s’arrête en quittant cette page.</p>
+<form id="auth" autocomplete="off"><label>Jeton administrateur<input id="secret" type="password" autocomplete="off" required></label><button class="primary">Ouvrir</button></form></div>
+<section id="admin" hidden>
+<form id="search" class="card"><label>Référence Découverte<input id="id" type="text" placeholder="Tous les dossiers ou un identifiant complet" autocomplete="off" maxlength="36"></label>
+<label>Afficher<select id="filtre"><option value="tous">Tous les dossiers</option><option value="recus">Compléments reçus</option></select></label>
+<button class="primary">Actualiser</button></form>
+<article id="invitation" class="card" hidden>
+<h2>Lien à transmettre en privé</h2><p id="recipient"></p>
+<input id="link" aria-label="Lien personnel" readonly><div class="buttons"><button id="copy" class="primary">Copier le lien</button><button id="dismiss" class="ghost">Masquer</button></div>
+<small>Ce lien s’affiche une seule fois. Quiconque le possède peut remplir le complément. Vérifiez le destinataire avant de l’envoyer.</small>
+</article>
+<div id="rows"></div>
+<div class="buttons"><button class="ghost" id="prev">Précédents</button><span id="counter"></span><button id="next" class="ghost">Suivants</button></div>
+</section>
+</main>
+<dialog id="payment" aria-labelledby="title"><h2 id="title">Confirmer le règlement</h2><p id="who"></p>
+<p id="explain"></p><label class="save"><input id="confirmed" type="checkbox">J’ai vérifié le règlement unique de 19 € TTC pour ce dossier.</label>
+<div class="buttons"><button id="cancel" class="ghost">Annuler</button><button class="primary" disabled id="issue">Créer le lien</button></div></dialog>
+<script src="../config.js"></script><script src="admin.js"></script>
+</body></html>
